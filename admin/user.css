@@ -1,0 +1,62 @@
+/* Basic table styling */
+.table {
+    width: 100%;
+    table-layout: auto; /* Allow columns to adjust based on content */
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+/* Styling table headers */
+.table th {
+    background-color: #ff920c;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    word-wrap: break-word;
+}
+
+/* Styling table cells */
+.table td {
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+    word-wrap: break-word; /* Ensures long words break onto the next line */
+    overflow: hidden; /* Prevent content overflow */
+}
+
+/* Responsive styling for small screens */
+@media (max-width: 768px) {
+    .table th, .table td {
+        padding: 8px; /* Reduced padding on smaller screens */
+    }
+    .table {
+        font-size: 14px; /* Adjust font size for smaller screens */
+    }
+}
+
+/* Styling for profile images */
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover; /* Maintain aspect ratio for profile images */
+}
+
+/* Table row hover effect */
+.table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Even row background */
+.table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Ensuring that no column overflows */
+.table td {
+    max-width: 250px; /* Set max-width for each cell */
+    text-overflow: ellipsis; /* If text overflows, display ellipsis (...) */
+    overflow: hidden;
+    white-space: nowrap; /* Prevent wrapping in table cells */
+}

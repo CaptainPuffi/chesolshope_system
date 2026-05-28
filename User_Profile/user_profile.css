@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f1f1f1;
+}
+
+.logo-name{
+    font-size: 24px;
+    color: #fff;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59);
+    padding: 3px 20px;
+    transition: top 0.3s; /* Smooth transition for fixed navbar */
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img{
+    height: 50px; /* Adjust logo height as needed */
+    margin-right: 10px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    position: relative; /* Ensures button is positioned relative to the input box */
+    width: 800px; /* Adjust width as needed */
+}
+
+.search-box {
+    width: 100%;
+    padding: 12px 50px 12px 12px; /* Adds space for the button inside */
+    font-size: 18px;
+    border: none;
+    border-radius: 5px; /* Rounded edges for the search box */
+    outline: none;
+    position: relative;
+    left: -20px;
+}
+
+.search-button {
+    position: absolute;
+    right: 40px; /* Positions button inside the input box */
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #ff9966; /* Icon color */
+}
+
+.search-button:hover {
+    color: #ff5ab8; /* Change icon color on hover */
+}
+
+
+.nav-actions a {
+    margin-left: 10px;
+    font-size: 18px;
+    color: #000;
+}
+
+.profile-page {
+    display: flex;
+    flex-direction: row;
+    padding: 40px;
+}
+
+.left-panel {
+    width: 20%;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.right-panel {
+    width: 100%;
+    padding: 100px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.profile-menu button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #f9f9f9;
+    text-align: left;
+}
+
+.profile-menu button.active {
+    background: #ff66c4;
+}
+
+.content {
+    display: none;
+}
+
+.content.active {
+    display: block;
+}
+
+.purchases-navbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+.purchases-navbar button {
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    flex: 1;
+    text-align: center;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.purchases-navbar button.active {
+    background: #ff9966;
+    color: #fff;
+}
+
+.purchases-list {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.purchases-item {
+    padding: 15px 10px;
+    font-size: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.purchases-item:last-child {
+    border-bottom: none;
+}
+
+.navbar a{
+    text-decoration: none;
+}
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #4c00b0;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button[type="submit"]:hover {
+    background-color: #3b008b;
+}
+
+

@@ -1,0 +1,182 @@
+/* Universal Reset */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+/* Body Background and Centering */
+body {
+    background-image: url('../Logo/background.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-direction: column; /* Ensure inputs stack vertically if needed */
+    align-items: center; /* Center items horizontally */
+    justify-content: center; /* Center items vertically */
+}
+
+/* Form Styling */
+.form {
+    background-color: #fff; /* Light background for contrast */
+    border-radius: 15px;
+    padding: 60px 40px; /* Adjust padding for better spacing */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    text-align: center;
+    width: 90%;
+    max-width: 400px; /* Ensure form doesn't get too wide */
+}
+
+/* Header Styling */
+.header-container {
+    margin-bottom: 20px;
+}
+
+header {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333; /* Dark color for text */
+}
+
+/* Logo Styling */
+.logo {
+    margin-bottom: 20px;
+}
+
+.logo img {
+    max-width: 100px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* OTP Inputs Container */
+.inputs {
+    display: flex; /* Align inputs horizontally */
+    justify-content: center; /* Center inputs */
+    gap: 10px; /* Space between inputs */
+}
+
+/* OTP Input Fields */
+.input {
+    width: 40px;  /* Set the width for square shape */
+    height: 50px; /* Set the height for a taller input */
+    text-align: center;
+    font-size: 24px;
+    border: 2px solid #ccc;
+    border-radius: 5px; /* Optional: round corners */
+    background-color: #ececec;
+    outline: none;
+    transition: border-color 0.3s, background-color 0.3s; /* Smooth transition */
+}
+
+.input:focus {
+    border-color: #4c00b0; /* Change border color on focus */
+    background-color: #fff; /* Highlight background */
+    box-shadow: 0 0 5px rgba(76, 0, 176, 0.5); /* Subtle glow */
+}
+
+/* Confirm Button */
+.field {
+    margin-top: 20px;
+}
+
+.field button {
+    width: 100%;
+    padding: 10px 0;
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59); /* Linear gradient added */
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s; /* Add button animation */
+}
+
+.field button:hover {
+    background: linear-gradient(to right, #ff5ab8, #ffb380, #ffde59); /* Adjusted for hover effect */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+.field button:active {
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59); /* Keep the same gradient on active */
+    transform: translateY(0); /* Remove lift effect */
+}
+
+/* Resend Link Styling */
+.resend {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #4c00b0;
+}
+
+.resend a {
+    text-decoration: none;
+    color: #4c00b0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.resend a:hover {
+    text-decoration: underline;
+    color: #3b0099; /* Darker purple on hover */
+}
+
+/* Error Message Styling */
+.error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Back Button Icon */
+.icon {
+    position: absolute; /* Adjusted for better placement */
+    top: 20px;
+    left: 20px;
+    font-size: 20px;
+    color: #4c00b0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.icon:hover {
+    color: #3b0099; /* Darker color on hover */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .form {
+        padding: 40px 20px; /* Reduce padding for smaller screens */
+    }
+
+    .inputs {
+        gap: 5px; /* Reduce space between inputs */
+    }
+
+    .input {
+        width: 35px; /* Smaller input boxes */
+        height: 45px;
+        font-size: 20px;
+    }
+
+    header {
+        font-size: 20px; /* Adjust header size */
+    }
+
+    .field button {
+        font-size: 16px; /* Adjust button size */
+    }
+}

@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f1f1f1;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59);
+    padding: 25px 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo-name {
+    font-size: 24px;
+}
+
+.logo-img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.user-icon {
+    color: rgb(0, 0, 0);
+    margin-left: 6px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-size: 20px;
+    margin-right: 3px;
+    text-align: center;
+}
+
+
+.checkout-container {
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.address-section,
+.item-section,
+.total-section {
+    margin-bottom: 30px;
+}
+
+h4 {
+    font-size: 20px;
+    color: #ff66c4;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+h4 i {
+    margin-right: 10px;
+    color: #ff9966;
+}
+
+p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.item-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.item-section th,
+.item-section td {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.item-section th {
+    background-color: #ff66c4;
+    color: white;
+}
+
+.item-section img {
+    max-width: 50px;
+    border-radius: 5px;
+}
+
+.delete-item {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-item:hover {
+    background-color: #ff0000;
+}
+
+.total-section select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.pricing p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.pricing .total {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff66c4;
+}
+
+/* Place Order button styles */
+.place-order-container {
+    display: flex;
+    justify-content: flex-end; /* Align the button to the right */
+}
+
+.btn-place-order-btn {
+    background-color: #ff66c4;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-place-order-btn:hover {
+    background-color: #e0559b;
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        width: 95%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    .btn-place-order-btn {
+        font-size: 16px;
+    }
+}
+

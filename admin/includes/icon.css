@@ -1,0 +1,27 @@
+/* Style for all icons inside the sidenav */
+.sidenav .icon {
+    color: #007BFF; /* A shade of blue that contrasts well with white */
+    font-size: 18px; /* Adjust size to match design */
+    transition: color 0.3s ease, transform 0.3s ease; /* Smooth color and hover effect */
+}
+
+/* Change color on hover */
+.sidenav .nav-item:hover .icon {
+    color: #0056b3; /* Darker blue for hover effect */
+    transform: scale(1.1); /* Slight zoom-in effect on hover */
+}
+
+/* Optional: Add background to icons for better visibility */
+.sidenav .icon-shape {
+    background-color: #f1f1f1; /* Light gray background for icons */
+    border-radius: 50%; /* Circular icon background */
+    padding: 10px; /* Spacing around the icon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hover effect for icon background */
+.sidenav .nav-item:hover .icon-shape {
+    background-color: #e0e0e0; /* Slightly darker gray on hover */
+}

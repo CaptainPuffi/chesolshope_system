@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+body {
+    background-image: url('../Logo/background.png');
+    backdrop-filter: blur(5px);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; /* Ensures the image covers the full viewport */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.form {
+    border-radius: 20px;
+    background: #fdfdfd;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto; /* This centers the form */
+    margin-right: 150px; /* Add this line to move the form to the right */  
+    box-shadow: 0px 4px 10px rgb(0, 0, 0);
+
+}
+
+.logo {
+    margin-bottom: 20px;
+}
+
+.logo img {
+    max-width: 150px;
+    display: block;
+    margin: 0 auto;
+}
+
+header {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.field-input {
+    width: 100%;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.field-input .icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.field-input input {
+    width: 100%;
+    padding: 10px 10px 10px 30px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.field {
+    width: 100%;
+    text-align: center;
+}
+
+.field button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59); /* Linear gradient added */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 20px;
+}
+
+.field button:hover {
+    background: linear-gradient(to right, #ff5ab8, #ffb380, #ffde59); /* Adjusted for hover effect */
+}
+
+.field button:active {
+    background: linear-gradient(to right, #ff66c4, #ff9966, #ffde59); /* Keep the same gradient on active */
+}
+
+
+
+
+.or-divider {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 18px;
+    color: #aaa;
+    position: relative;
+}
+
+.or-divider span {
+    background: #fff;
+    padding: 0 10px;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: '';
+    display: inline-block;
+    width: 45%;
+    height: 1px;
+    background: #aaa;
+    position: absolute;
+    top: 50%;
+}
+
+.or-divider::before {
+    left: 0;
+}
+
+.or-divider::after {
+    right: 0;
+}
+
+.social-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.social {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 48%;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.fb {
+    background-color: #3b5998;
+}
+
+.google {
+    background-color: #db4437;
+}
+
+.links {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.links a {
+    color: #4c00b0;
+    text-decoration: none;
+}
+
+.eye-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.eye-toggle:hover {
+    opacity: 1;
+}
+
+
+.message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px; /* Increased padding for better appearance */
+    background-color: #f8d7da; /* Bright red background */
+    color: #721c24; /* White text for contrast */
+    border: 1px solid #f5c6cb; /* Darker red border */
+    border-radius: 5px;
+    width: 100%;
+    margin: 10px 0;
+    font-size: 16px;
+    white-space: nowrap; /* Prevent line breaks */
+    overflow: hidden; /* Prevent overflow */
+    text-overflow: ellipsis; /* Add ellipsis if text overflows */
+}
+
+
+.message p {
+    margin: 0;
+    display: inline; /* Keep text inline */
+}
+
+
+
+.name-container .field-input {
+    flex: 1;
+}
+
+
+.name-container {
+    display: flex; /* Use flexbox to align the items */
+    justify-content: space-between; /* Create space between the elements */
+    width: 100%; /* Ensure it takes up the full width */
+}
+
+.forgot {
+    margin-top: 10px;
+    font-size: 15px;
+    text-align: right; /* Align to right */
+    text-decoration: none;
+    white-space: nowrap; /* Prevent text from wrapping to the next line */
+}
+
+.phone {
+    margin-top: 10px;
+    font-size: 15px;
+    text-align: left; /* Align text to the left */
+    text-decoration: none;
+}
+
+/* Basic styles for the header section */
+.header-text {
+    padding: 50px 20px; /* Padding for spacing */
+    margin-left: 50px; /* Right margin to limit space on the right side */
+}
+
+/* Styling for the h1 tag */
+.header-text h1 {
+    font-size: 4rem; /* Adjust font size for attention-grabbing */
+    color: white; /* White text color for the main heading */
+    font-weight: bold; /* Bold font to make it stand out */
+    margin: 0; /* Remove default margin */
+    line-height: 1.2; /* Adjust line height for spacing */ 
+    letter-spacing: 2px; /* Increase letter spacing for a sleek effect */
+    position: relative;
+    height: 200px;
+    font-family: 'Lato', sans-serif;
+    
+    
+    
+}
+
+/* Styling for the paragraph text */
+.header-text p {
+    font-size: 1.2rem; /* Slightly smaller font for the paragraph */
+    color: #fff; /* White text for consistency */
+    margin-top: 10px; /* Add some space between the heading and the paragraphs */
+    font-family: 'Arial', sans-serif; /* Use a clean sans-serif font */
+    width: 100%;
+}
+
+
+/* Follow button for facebook link*/
+
+.follow button {
+    width: 50%;
+    padding: 10px;
+    border: 2px solid #fff; /* White border */
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 20px;
+    margin-top: 20px;
+    background-color: transparent; /* No background color */
+    color: white; /* Text color white */
+    white-space: nowrap;
+}
+
+.follow button:hover {
+    background-color: white; /* White background on hover */
+    color: black; /* Text color turns black on hover */
+    border-color: #fff; /* Keeps white border on hover */
+}
+
+.follow button:active {
+    background-color: white; /* White background on active */
+    color: black; /* Text color turns black on active */
+    border-color: #fff; /* Keeps white border on active */
+}
